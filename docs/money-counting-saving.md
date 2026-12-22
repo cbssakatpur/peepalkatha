@@ -32,7 +32,11 @@
 - **10–12:** bank khaata (account) and passbook, byaaj (interest) in simple counting, mehngai (inflation) through atta and doodh prices over years, bima (insurance) as samuhik suraksha (shared protection).
 - **12–14:** budget, karz (debt) and its cost, credit card trap, UPI and digital suraksha, vigyapan and dark patterns, counting true yearly cost of subscriptions.
 - **14–16:** nivesh (investment) basics — share, mutual fund, SIP as concepts with risk first; compounding counted over years; kar (tax) as nagrik yogdaan (citizen contribution); fraud and double-money scams; earning, skill and honest work.
-- Always: risk before return, parents in the loop, no real-money trading or gambling-like products for children, no financial advice to individual families.
+- **Non-negotiable (Chandrabhan, 22 December 2026): no real-money trading or gambling-like products for children, and parents always in the loop.** Risk before return; no financial advice to individual families.
+
+## Non-negotiable rule
+
+**No real-money trading or gambling-like products for children, and parents always in the loop.** Financial education in PeepalKatha is counting, saving, budgeting and understanding — never speculation, never betting, never a product a child can lose money on.
 
 ## Teaching rules
 - Real counting with real objects before screens; parents count with the child.

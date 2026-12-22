@@ -22,6 +22,7 @@ This is the line that protects children and the business:
 - **Not open-ended chat.** The companion delivers expert-reviewed lesson scripts with bounded branching. Free conversation is limited to lesson-related questions with safe, scripted fallbacks.
 - **Not a therapist, doctor or counsellor.** Distress or disclosure triggers the safeguarding flow, not counselling by AI.
 - **No memory of the child's private life.** Only parent-visible learning progress: lessons done, choices in broad categories, tasks completed. No profiling, no advertising.
+- **No real-money trading or gambling-like products for children, and parents always in the loop** — including in money and financial-education lessons.
 - **No engagement loops.** Sessions end. No streaks, no "come back soon", no notifications to the child. Reminders go to parents.
 
 ## 3. How a session works
