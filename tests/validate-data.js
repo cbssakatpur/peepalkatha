@@ -25,6 +25,7 @@ for (const lesson of data.lessons) {
   check(!ids.has(lesson.id), `unique lesson id ${lesson.id}`);
   ids.add(lesson.id);
   check(Boolean(lesson.title && lesson.pillar && lesson.ageBand), `lesson ${lesson.id} has title, pillar, ageBand`);
+  check(lesson.localisation && lesson.localisation.status, `lesson ${lesson.id} has localisation plan`);
   check(lesson.media && lesson.media.basis === "video", `lesson ${lesson.id} is video-based`);
   check(lesson.media && lesson.media.voice === "neutral", `lesson ${lesson.id} has neutral voice`);
   check(lesson.media && lesson.media.languages.length === 14 && lesson.media.languages.includes('hinglish') && lesson.media.languages.includes('gbm') && lesson.media.languages.includes('kfy'), `lesson ${lesson.id} has 14 regional languages incl. Hinglish, Garhwali, Kumaoni`);
@@ -51,6 +52,7 @@ const requiredFiles = [
   "docs/video-voice-spec.md",
   "docs/ai-companion-spec.md",
   "docs/katha-character-bible.md",
+  "docs/cultural-localisation.md",
   "lessons/sample-lesson-ages-4-7-my-body-belongs-to-me.md",
   "lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md",
   "lessons/sample-lesson-ages-12-16-just-one-photo.md"
