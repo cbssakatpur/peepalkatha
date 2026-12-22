@@ -17,7 +17,7 @@ Every lesson is an animated video first, not text or audio with pictures added l
 ## 2. Neutral voice, regional languages
 
 - One neutral narrator voice per language: calm, warm, gender-neutral in feel, neither a "mother voice" nor a "father voice", never a child's voice, never a celebrity or family imitation.
-- Same language set approach as KushuKissu: Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic and English at launch planning, expanding by demand. (Arabic serves Gulf-based Indian families as on KushuKissu.)
+- Same language set approach as KushuKissu: Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic and English at launch planning, expanding by demand. (Arabic serves Gulf-based Indian families as on KushuKissu.)
 - Scripts are written in each language, not translated word-for-word: idioms, names, foods, festivals and family terms must feel local.
 - Voice production: recorded human voice artists preferred for trust; high-quality synthetic voice only with disclosure to parents and expert review, using the same neutral character.
 - Consistent narrator identity per language across all lessons, so children recognise "the storyteller" — clearly a fictional narrator, never presented as a relative or friend.

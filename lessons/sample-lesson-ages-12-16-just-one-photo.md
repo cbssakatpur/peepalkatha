@@ -6,7 +6,7 @@
 **Age group:** 12–16
 **Pillar:** Body, consent and relationships
 **Duration:** 12 minutes
-**Format:** Animated video story with interactive pause-point choices, neutral narrator voice in the teenager's regional language (Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English), subtitles on. Parent summary at the end.
+**Format:** Animated video story with interactive pause-point choices, neutral narrator voice in the teenager's regional language (Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English), subtitles on. Parent summary at the end.
 **Learning goal:** The teenager understands that a private image, once sent, cannot be controlled or taken back; can recognise pressure disguised as affection; knows how to refuse without escalating; and knows the exact steps if an image of them is shared or used for blackmail — stop, do not pay or send more, save evidence, tell an adult, report.
 
 > Production note: Draft for expert review before recording in any language. Write each language version natively, not as a literal translation; localise names, school details and messaging-app references without naming real platforms. The narrator is calm, neutral and respectful — never preachy, never a peer, never a confidant who keeps secrets from parents. No images of bodies are shown or described; the lesson is about pressure, control and what to do. Parent preview should be available before this lesson unlocks.

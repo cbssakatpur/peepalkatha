@@ -74,7 +74,7 @@
     });
   }
 
-  var langMap = { hi: "hi-IN", bho: "hi-IN", pa: "pa-IN", ta: "ta-IN", ml: "ml-IN", bn: "bn-IN", te: "te-IN", ar: "ar-SA", en: "en-IN" };
+  var langMap = { hinglish: "hi-IN", hi: "hi-IN", gbm: "hi-IN", kfy: "hi-IN", mr: "mr-IN", kn: "kn-IN", bho: "hi-IN", pa: "pa-IN", ta: "ta-IN", ml: "ml-IN", bn: "bn-IN", te: "te-IN", ar: "ar-SA", en: "en-IN" };
   var narrateBtn = document.getElementById("narrate-btn");
   var langSelect = document.getElementById("lesson-language");
   if (narrateBtn && "speechSynthesis" in window) {

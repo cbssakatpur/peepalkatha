@@ -6,7 +6,7 @@ School teaches subjects. PeepalKatha teaches life: body safety, safe people
 and strangers, talking to parents, feelings and confidence, money, time and
 screens, friendship and online life, and practical everyday skills — through
 animated video stories with a neutral voice in the child's regional language
-(Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English).
+(Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English).
 
 What grandparents once taught, taught safely for today's children.
 

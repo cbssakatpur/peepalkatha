@@ -6,7 +6,7 @@
 **Age group:** 4–7
 **Pillar:** Body safety and boundaries
 **Duration:** 7 minutes
-**Format:** Animated video story with interactive pause-point choices, neutral narrator voice in the child's regional language (Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English), subtitles on. A parent or guardian should be nearby for this age group. Parent summary at the end.
+**Format:** Animated video story with interactive pause-point choices, neutral narrator voice in the child's regional language (Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English), subtitles on. A parent or guardian should be nearby for this age group. Parent summary at the end.
 **Learning goal:** The child can say, in their own words, that their body belongs to them; can tell a liked hug from an unwanted one; and knows the three steps — say "No / Stop", move away, tell a safe adult.
 
 > Production note: Draft for expert review before recording in any language. Write each language version natively, not as a literal translation; localise names, greetings, food and family details. The narrator is a calm, neutral, grandparent-like fictional storyteller, clearly introduced as a storyteller — never as family, a friend, or someone who keeps secrets. No graphic content; private parts are introduced only through the swimwear rule in this lesson, with correct simple names handled in lesson 4-7-02 under expert and parent guidance.

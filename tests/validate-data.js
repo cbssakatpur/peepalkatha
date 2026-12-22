@@ -27,7 +27,7 @@ for (const lesson of data.lessons) {
   check(Boolean(lesson.title && lesson.pillar && lesson.ageBand), `lesson ${lesson.id} has title, pillar, ageBand`);
   check(lesson.media && lesson.media.basis === "video", `lesson ${lesson.id} is video-based`);
   check(lesson.media && lesson.media.voice === "neutral", `lesson ${lesson.id} has neutral voice`);
-  check(lesson.media && lesson.media.languages.length === 9, `lesson ${lesson.id} has 9 regional languages`);
+  check(lesson.media && lesson.media.languages.length === 14 && lesson.media.languages.includes('hinglish') && lesson.media.languages.includes('gbm') && lesson.media.languages.includes('kfy'), `lesson ${lesson.id} has 14 regional languages incl. Hinglish, Garhwali, Kumaoni`);
 }
 check(counts["4-7"] === 40, `40 lessons for ages 4-7 (got ${counts["4-7"]})`);
 check(counts["8-11"] === 48, `48 lessons for ages 8-11 (got ${counts["8-11"]})`);

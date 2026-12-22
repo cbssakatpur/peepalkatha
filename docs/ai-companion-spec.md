@@ -11,7 +11,7 @@ Working character direction: **"Katha"**, the storyteller under the peepal tree.
 - **8–11:** friendly mentor, curious questions, scenario role-play.
 - **12–16:** respectful, direct, never preachy, never a peer.
 
-Languages: Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English — written natively in each language, not translated.
+Languages: Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English — written natively in each language, not translated.
 
 ## 2. What the companion is not
 

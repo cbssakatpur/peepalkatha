@@ -48,7 +48,7 @@ The child experiences warm, animated video stories with a neutral narrator voice
 ## 4. Positioning
 
 ### Category
-Parent-guided life-skills mentoring for children, delivered through animated video stories and scenarios with a neutral voice in Indian regional languages (Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English — the same language approach as KushuKissu).
+Parent-guided life-skills mentoring for children, delivered through animated video stories and scenarios with a neutral voice in Indian regional languages (Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English — the same language approach as KushuKissu).
 
 ### What it is
 - A structured curriculum, not open-ended chat
