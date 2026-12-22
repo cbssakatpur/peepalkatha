@@ -19,6 +19,9 @@ Early concept prototype. This repository contains:
   principles and launch path.
 - `docs/curriculum-4-16.md` — the full lesson-by-lesson curriculum:
   40 lessons for ages 4–7, 48 for ages 8–11, 48 for ages 12–16.
+- `lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md` — a full
+  sample voice-lesson script with branches, parent summary and safeguarding
+  notes, showing the tone and structure of a PeepalKatha lesson.
 
 ## Principles
 
