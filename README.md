@@ -1,0 +1,49 @@
+# PeepalKatha
+
+**Life lessons for children aged 4–16, with parents in the loop.**
+
+School teaches subjects. PeepalKatha teaches life: body safety, safe people
+and strangers, talking to parents, feelings and confidence, money, time and
+screens, friendship and online life, and practical everyday skills — through
+stories and scenarios in the child's language.
+
+What grandparents once taught, taught safely for today's children.
+
+## Status
+
+Early concept prototype. This repository contains:
+
+- `index.html`, `css/`, `js/`, `data/` — a static landing page with the
+  age-wise curriculum overview and a demo waitlist form (no data is sent).
+- `docs/concept-positioning.md` — concept, positioning, safeguarding
+  principles and launch path.
+- `docs/curriculum-4-16.md` — the full lesson-by-lesson curriculum:
+  40 lessons for ages 4–7, 48 for ages 8–11, 48 for ages 12–16.
+
+## Principles
+
+- The customer is the parent; the learner is the child.
+- Parent account, consent and visibility. No secrets between product and child.
+- No human hosts, stranger contact, private messaging or meetings.
+- A structured curriculum, not open-ended chat or companionship.
+- Expert review of body-safety, adolescence and wellbeing content before release.
+- Separate brand and safeguarding model from any adults-only product.
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+## Next steps
+
+1. Confirm name, domain and trademark.
+2. Expert review board: child psychologist, paediatrician, educator,
+   child-safety specialist, parents from each launch language.
+3. Pilot ages 8–11 in two languages with 24 core lessons.
+4. Connect the waitlist form to a real provider with parent consent.
+5. Compliance review for India's DPDP Act (children's data) and applicable
+   child-protection law before launch.

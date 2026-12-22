@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PeepalKatha — Life lessons for children, with parents in the loop</title>
+  <meta name="description" content="School teaches subjects. PeepalKatha teaches life: body safety, money, time, confidence and talking to parents, through stories in your child's language.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="PeepalKatha home">
+      <span class="brand-mark" aria-hidden="true">🌳</span>
+      <span>PeepalKatha</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#ages">Age groups</a>
+      <a href="#pillars">What we teach</a>
+      <a href="#how">How it works</a>
+      <a href="#safety">Safety</a>
+    </nav>
+    <a class="button button-small" href="#waitlist">Join the waitlist</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Life lessons for children aged 4–16</p>
+      <h1>School teaches subjects.<br>Who teaches life?</h1>
+      <p class="hero-copy">
+        Good touch and bad touch. Strangers and secrets. Money, time, confidence
+        and telling you the truth. PeepalKatha teaches the lessons nobody teaches —
+        through stories in your child's language, with you always in the loop.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#waitlist">Start the free first lessons</a>
+        <a class="button button-secondary" href="#ages">See the age-wise curriculum</a>
+      </div>
+      <ul class="trust-strip" aria-label="Trust commitments">
+        <li>Parent-controlled</li>
+        <li>No stranger contact</li>
+        <li>No secrets from parents</li>
+        <li>Expert-reviewed lessons</li>
+      </ul>
+    </section>
+
+    <section class="section" id="ages">
+      <p class="eyebrow">Three age groups</p>
+      <h2>Right lesson, right age</h2>
+      <div class="age-tabs" role="tablist" aria-label="Choose an age group"></div>
+      <article class="age-panel" id="age-panel" aria-live="polite"></article>
+    </section>
+
+    <section class="section section-alt" id="pillars">
+      <p class="eyebrow">Eight pillars</p>
+      <h2>What we teach</h2>
+      <div class="pillar-grid" id="pillar-grid"></div>
+    </section>
+
+    <section class="section" id="how">
+      <p class="eyebrow">How it works</p>
+      <h2>A story, a choice, a conversation at home</h2>
+      <ol class="steps">
+        <li><strong>Parent chooses</strong><span>Age group, language and topics. You stay in control.</span></li>
+        <li><strong>Child listens and answers</strong><span>A short story or scenario, then: “What would you do?”</span></li>
+        <li><strong>One clear rule</strong><span>Simple words your child can remember and use.</span></li>
+        <li><strong>Small real-life task</strong><span>Save a coin, plan an evening, tell a parent one true thing.</span></li>
+        <li><strong>Parent summary</strong><span>What was taught, plus one dinner-table question to ask.</span></li>
+      </ol>
+    </section>
+
+    <section class="section section-alt" id="safety">
+      <p class="eyebrow">Safety by design</p>
+      <h2>Built for trust, not engagement</h2>
+      <div class="safety-grid">
+        <article><h3>No strangers, ever</h3><p>No human hosts, no private chats, no meetings. A structured curriculum, not open-ended companionship.</p></article>
+        <article><h3>No secrets</h3><p>Every lesson encourages children to tell parents and trusted adults. Telling is always right.</p></article>
+        <article><h3>Parents see everything</h3><p>Topics, summaries, progress and controls sit with the parent account.</p></article>
+        <article><h3>Expert reviewed</h3><p>Body-safety, adolescence and wellbeing content reviewed by qualified specialists before release.</p></article>
+      </div>
+    </section>
+
+    <section class="section waitlist" id="waitlist">
+      <p class="eyebrow">Launching soon</p>
+      <h2>Be first to try the free lessons</h2>
+      <p>Tell us your child's age group and language. We will write when the first lessons open.</p>
+      <form id="waitlist-form">
+        <label>
+          Parent email
+          <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label>
+          Child's age group
+          <select name="ageGroup" required>
+            <option value="">Choose</option>
+            <option>4–7</option>
+            <option>8–11</option>
+            <option>12–16</option>
+          </select>
+        </label>
+        <label>
+          Language
+          <select name="language" required>
+            <option value="">Choose</option>
+            <option>Hindi</option><option>Bhojpuri</option><option>Punjabi</option>
+            <option>Tamil</option><option>Malayalam</option><option>Bengali</option>
+            <option>Telugu</option><option>English</option>
+          </select>
+        </label>
+        <button class="button" type="submit">Join the waitlist</button>
+        <p class="form-note" id="form-note">Demo form: connect this to your waitlist provider before launch. No data leaves this page.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>PeepalKatha</strong> — Life lessons for children, with parents in the loop.</p>
+    <p>What grandparents once taught, taught safely for today's children.</p>
+  </footer>
+
+  <script src="data/curriculum.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
