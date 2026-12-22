@@ -20,9 +20,10 @@ Early concept prototype. This repository contains:
   principles and launch path.
 - `docs/curriculum-4-16.md` — the full lesson-by-lesson curriculum:
   40 lessons for ages 4–7, 48 for ages 8–11, 48 for ages 12–16.
-- `lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md` — a full
-  sample voice-lesson script with branches, parent summary and safeguarding
-  notes, showing the tone and structure of a PeepalKatha lesson.
+- `lessons/` — full sample animated-video lesson scripts with pause-point
+  branches, parent summaries and safeguarding notes, one per age band:
+  ages 4–7 “My Body Belongs to Me”, ages 8–11 “The Secret That Must Be Told”,
+  ages 12–16 “Just One Photo”.
 - `docs/video-voice-spec.md` — all lessons video-based, neutral voice in
   Indian regional languages, same language approach as KushuKissu.com.
 - `docs/structure-architecture.md` — what the concept entails: product
