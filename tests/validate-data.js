@@ -25,6 +25,7 @@ for (const lesson of data.lessons) {
   check(!ids.has(lesson.id), `unique lesson id ${lesson.id}`);
   ids.add(lesson.id);
   check(Boolean(lesson.title && lesson.pillar && lesson.ageBand), `lesson ${lesson.id} has title, pillar, ageBand`);
+  check(lesson.game && lesson.song && lesson.rhyme, `lesson ${lesson.id} has game, song and rhyme plan`);
   check(lesson.localisation && lesson.localisation.status, `lesson ${lesson.id} has localisation plan`);
   check(lesson.media && lesson.media.basis === "video", `lesson ${lesson.id} is video-based`);
   check(lesson.media && lesson.media.voice === "neutral", `lesson ${lesson.id} has neutral voice`);
@@ -53,6 +54,9 @@ const requiredFiles = [
   "docs/ai-companion-spec.md",
   "docs/katha-character-bible.md",
   "docs/cultural-localisation.md",
+  "docs/games-and-songs-spec.md",
+  "app/games.html",
+  "js/games.js",
   "lessons/sample-lesson-ages-4-7-my-body-belongs-to-me.md",
   "lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md",
   "lessons/sample-lesson-ages-12-16-just-one-photo.md"
