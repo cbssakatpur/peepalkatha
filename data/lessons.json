@@ -1,0 +1,1365 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "4-7-01",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "My body belongs to me",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-02",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Private parts are private (correct, simple names; swimwear rule)",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-03",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Good touch: hugs we like, holding hands to cross the road",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-04",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Bad touch and confusing touch: when something feels wrong",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-05",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Saying \"No\", \"Stop\" and moving away — even to people we know",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-06",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "No secrets about touch: surprises are happy, secrets about bodies are told",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-07",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Bath time, changing clothes and toilet privacy",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-08",
+      "ageBand": "4-7",
+      "pillar": "Body safety and boundaries",
+      "title": "Who may help with bathing/toilet, and when to tell a parent",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-09",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "My safe people circle (parents, grandparents, teacher)",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-10",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "Strangers: be polite, stay with your adult",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-11",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "\"Come with me\" tricks: sweets, puppies, \"your mother sent me\"",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-12",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "If I get lost: stay in one place, find a mother with children / shopkeeper / police",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-13",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "People we know can also break rules — telling is always right",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-14",
+      "ageBand": "4-7",
+      "pillar": "Safe people and strangers",
+      "title": "Safe and unsafe places at home, school and outside",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-15",
+      "ageBand": "4-7",
+      "pillar": "Talking to parents",
+      "title": "Telling Amma/Appa everything: happy, sad, scary, confusing",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-16",
+      "ageBand": "4-7",
+      "pillar": "Talking to parents",
+      "title": "\"I broke it\" — telling the truth when something goes wrong",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-17",
+      "ageBand": "4-7",
+      "pillar": "Talking to parents",
+      "title": "Asking for help is brave",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-18",
+      "ageBand": "4-7",
+      "pillar": "Talking to parents",
+      "title": "Listening and answering: how families talk",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-19",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Naming feelings: happy, sad, angry, scared, shy, proud",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-20",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "What to do when I feel angry (breathe, count, tell)",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-21",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Sharing and waiting for my turn",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-22",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Saying sorry and making it right",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-23",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Trying again: mistakes help us learn",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-24",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Speaking up: answering, greeting, introducing myself",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-25",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Kind words and hurtful words",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-26",
+      "ageBand": "4-7",
+      "pillar": "Feelings, confidence and character",
+      "title": "Being kind to animals, plants and helpers at home",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-27",
+      "ageBand": "4-7",
+      "pillar": "Money",
+      "title": "Coins and notes: what money is for",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-28",
+      "ageBand": "4-7",
+      "pillar": "Money",
+      "title": "My piggy bank: saving for something I want",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-29",
+      "ageBand": "4-7",
+      "pillar": "Money",
+      "title": "Waiting to buy: not everything, not right now",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-30",
+      "ageBand": "4-7",
+      "pillar": "Money",
+      "title": "Giving: sharing a little with someone who needs it",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-31",
+      "ageBand": "4-7",
+      "pillar": "Time, screens and habits",
+      "title": "Morning, afternoon, night: my day has a rhythm",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-32",
+      "ageBand": "4-7",
+      "pillar": "Time, screens and habits",
+      "title": "Sleep makes me strong",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-33",
+      "ageBand": "4-7",
+      "pillar": "Time, screens and habits",
+      "title": "Screen time: stopping when the timer rings",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-34",
+      "ageBand": "4-7",
+      "pillar": "Time, screens and habits",
+      "title": "Brushing, bathing, washing hands, tidying my things",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-35",
+      "ageBand": "4-7",
+      "pillar": "Friendship and play",
+      "title": "Making a friend: hello, my name is…",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-36",
+      "ageBand": "4-7",
+      "pillar": "Friendship and play",
+      "title": "When a friend says \"you can't play\"",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-37",
+      "ageBand": "4-7",
+      "pillar": "Friendship and play",
+      "title": "Teasing vs joking: when it stops being funny",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-38",
+      "ageBand": "4-7",
+      "pillar": "Friendship and play",
+      "title": "Playing safely: roads, water, heights, sharp things",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-39",
+      "ageBand": "4-7",
+      "pillar": "Practical life",
+      "title": "My name, parents' names, home area, and one phone number (through song)",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "4-7-40",
+      "ageBand": "4-7",
+      "pillar": "Practical life",
+      "title": "Festivals, grandparents and family stories: where I come from",
+      "durationMinutes": 7,
+      "format": "story",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-01",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "Body rules revisited: consent, privacy and respect for others' bodies",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-02",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "Confusing touch and uncomfortable attention, including from known people",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-03",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "Changing bodies: what puberty is, in simple, calm language (parent-approved timing)",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-04",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "Bathrooms, changing rooms, sleepovers: privacy and safety rules",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-05",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "Photos of my body: never share, always tell",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-06",
+      "ageBand": "8-11",
+      "pillar": "Body safety and boundaries",
+      "title": "If something happened: it is never your fault, tell until someone helps",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-07",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Stranger tricks at this age: lifts, gifts, \"help me find…\", fake emergencies",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-08",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Unsafe adults: special attention, gifts, secrets, alone time",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-09",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Grooming in simple words: how manipulation works",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-10",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Going out alone: routes, check-ins, what to do if followed",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-11",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Public transport, autos, lifts and staircases: smart habits",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-12",
+      "ageBand": "8-11",
+      "pillar": "Safe people, strangers and unsafe situations",
+      "title": "Emergency readiness: numbers, address, trusted neighbours, Child Helpline 1098",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-13",
+      "ageBand": "8-11",
+      "pillar": "Talking to parents",
+      "title": "Telling parents early: small tell, small problem",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-14",
+      "ageBand": "8-11",
+      "pillar": "Talking to parents",
+      "title": "When you fear punishment: how to start the conversation",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-15",
+      "ageBand": "8-11",
+      "pillar": "Talking to parents",
+      "title": "Family rules and why they exist; disagreeing respectfully",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-16",
+      "ageBand": "8-11",
+      "pillar": "Talking to parents",
+      "title": "Secrets vs privacy: what families share and what stays private",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-17",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Embarrassment and what others think",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-18",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Failure: marks, matches and not being selected",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-19",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Jealousy, comparison and gratitude",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-20",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Confidence: speaking in class, stage fear, asking questions",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-21",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Honesty when lying feels easier",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-22",
+      "ageBand": "8-11",
+      "pillar": "Feelings, confidence and character",
+      "title": "Responsibility: chores, homework, keeping promises",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-23",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Pocket money: plan before you spend",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-24",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Needs vs wants",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-25",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Saving for a goal: the 4-week challenge",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-26",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Prices, change and checking bills",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-27",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Ads and offers: how shops make you want things",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-28",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Borrowing, lending and saying no to money requests",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-29",
+      "ageBand": "8-11",
+      "pillar": "Money",
+      "title": "Giving and charity with thought",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-30",
+      "ageBand": "8-11",
+      "pillar": "Time, screens and habits",
+      "title": "Planning my evening: homework, play, family, screens",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-31",
+      "ageBand": "8-11",
+      "pillar": "Time, screens and habits",
+      "title": "Screen addiction loops: games and videos designed to keep you",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-32",
+      "ageBand": "8-11",
+      "pillar": "Time, screens and habits",
+      "title": "Sleep, food, exercise and energy for learning",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-33",
+      "ageBand": "8-11",
+      "pillar": "Time, screens and habits",
+      "title": "Homework without last-minute panic",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-34",
+      "ageBand": "8-11",
+      "pillar": "Time, screens and habits",
+      "title": "Reading habit and curiosity: asking good questions",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-35",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Real friends vs followers",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-36",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Peer pressure: dares, stealing, cheating, excluding others",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-37",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Bullying: target, bully, bystander — and what each can do",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-38",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Online strangers in games and chats",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-39",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Sharing photos, location and school details online",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-40",
+      "ageBand": "8-11",
+      "pillar": "Friendship, peer pressure and online world",
+      "title": "Group chats: jokes that hurt, forwarding without thinking",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-41",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Road safety as a pedestrian and cyclist",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-42",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Fire, water, electricity and kitchen safety",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-43",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Basic first aid and when to call an adult",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-44",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Helping at home: cooking basics, cleaning, caring for grandparents",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-45",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Respecting helpers, drivers, watchmen and everyone who works",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-46",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Environment: waste, water, trees and our street",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-47",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "Festivals and other religions: respect and curiosity",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "8-11-48",
+      "ageBand": "8-11",
+      "pillar": "Practical life",
+      "title": "My strengths: what I am good at, what I want to learn",
+      "durationMinutes": 10,
+      "format": "scenario",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-01",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Consent: freely given, reversible, never assumed",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-02",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Boundaries in friendships and early relationships",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-03",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Unsafe relationships: control, jealousy, pressure, isolation",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-04",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Image sharing: why \"just one photo\" can never be taken back",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-05",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Sextortion and blackmail: stop, do not pay, tell an adult, report",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-06",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Grooming and manipulation by older people, online and offline",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-07",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Puberty, periods, hygiene and health without shame (separate parent-approved tracks where families prefer)",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-08",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Pornography and curiosity: what it is, what it distorts, where to ask questions safely",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-09",
+      "ageBand": "12-16",
+      "pillar": "Body, consent and relationships",
+      "title": "Respect: no means no, in every language, every time",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-10",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Parties, outings and peer settings: exit plans and trusted contacts",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-11",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Alcohol, vaping and substances: how pressure works, how to refuse and leave",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-12",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Riding, driving age, helmets and road risk",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-13",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Scams: OTP fraud, fake jobs, gaming skins, investment tips, loan apps",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-14",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Location sharing, stalking and digital footprints",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-15",
+      "ageBand": "12-16",
+      "pillar": "Safety and judgement",
+      "title": "Emergency thinking: accidents, harassment, helping someone in trouble",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-16",
+      "ageBand": "12-16",
+      "pillar": "Family communication",
+      "title": "Talking to parents about hard things: timing, honesty, repair after conflict",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-17",
+      "ageBand": "12-16",
+      "pillar": "Family communication",
+      "title": "Privacy vs secrecy in teenage life",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-18",
+      "ageBand": "12-16",
+      "pillar": "Family communication",
+      "title": "Respecting parents while becoming your own person",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-19",
+      "ageBand": "12-16",
+      "pillar": "Family communication",
+      "title": "Sibling conflict and fairness at home",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-20",
+      "ageBand": "12-16",
+      "pillar": "Family communication",
+      "title": "Caring for grandparents and elders: time, patience, stories",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-21",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Identity: who am I beyond marks, looks and followers?",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-22",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Body image and comparison in the age of filters",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-23",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Anxiety, low mood and when to seek help (with helpline signposting)",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-24",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Failure and rejection: exams, selections, friendships",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-25",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Confidence and public speaking",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-26",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Integrity: cheating, plagiarism, shortcuts and their cost",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-27",
+      "ageBand": "12-16",
+      "pillar": "Mind, confidence and character",
+      "title": "Purpose and values: deciding what kind of person to become",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-28",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "How money works: earning, saving, spending, giving",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-29",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "UPI and digital payments: safety, limits, fraud patterns",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-30",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "Budgeting a monthly allowance",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-31",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "Subscriptions, in-app purchases and dark patterns",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-32",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "Saving and investing basics: interest, compounding, risk, scams",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-33",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "Earning honestly: skills, freelancing caution, fake job traps",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-34",
+      "ageBand": "12-16",
+      "pillar": "Money",
+      "title": "Family money: respect, gratitude and contribution",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-35",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "Phone discipline: notifications, feeds and attention",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-36",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "Study systems: planning, revision, deep work, sleep",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-37",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "Procrastination and starting hard things",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-38",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "Exercise, food and energy in adolescence",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-39",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "Reading, news and thinking for yourself",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-40",
+      "ageBand": "12-16",
+      "pillar": "Time, focus and habits",
+      "title": "AI tools: using them to learn, not to cheat or outsource thinking",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-41",
+      "ageBand": "12-16",
+      "pillar": "Social and online life",
+      "title": "Social media: performance, envy and real friendship",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-42",
+      "ageBand": "12-16",
+      "pillar": "Social and online life",
+      "title": "Influencers, advertising and manufactured desire",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-43",
+      "ageBand": "12-16",
+      "pillar": "Social and online life",
+      "title": "Group chats, pile-ons and digital cruelty",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-44",
+      "ageBand": "12-16",
+      "pillar": "Social and online life",
+      "title": "Misinformation, forwards and verifying before sharing",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-45",
+      "ageBand": "12-16",
+      "pillar": "Social and online life",
+      "title": "Online communities: belonging without losing judgement",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-46",
+      "ageBand": "12-16",
+      "pillar": "Future and practical life",
+      "title": "Career curiosity: interests, subjects, skills, no single right path",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-47",
+      "ageBand": "12-16",
+      "pillar": "Future and practical life",
+      "title": "Practical skills: cooking, repairs, documents, banking basics, travel safety",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    },
+    {
+      "id": "12-16-48",
+      "ageBand": "12-16",
+      "pillar": "Future and practical life",
+      "title": "Citizenship: voting when eligible, law basics, respecting public spaces, helping in emergencies",
+      "durationMinutes": 13,
+      "format": "dilemma",
+      "reviewStatus": "draft",
+      "languages": []
+    }
+  ]
+}

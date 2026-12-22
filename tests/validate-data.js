@@ -1,0 +1,58 @@
+// Validates curriculum data and required project structure.
+// Run: node tests/validate-data.js
+const fs = require("fs");
+const path = require("path");
+
+const root = path.join(__dirname, "..");
+let failures = 0;
+function check(condition, message) {
+  if (!condition) {
+    console.error("FAIL:", message);
+    failures += 1;
+  } else {
+    console.log("ok:", message);
+  }
+}
+
+const data = JSON.parse(fs.readFileSync(path.join(root, "data/lessons.json"), "utf8"));
+check(Array.isArray(data.lessons), "lessons.json has a lessons array");
+check(data.lessons.length === 136, `136 lessons total (got ${data.lessons.length})`);
+
+const counts = {};
+const ids = new Set();
+for (const lesson of data.lessons) {
+  counts[lesson.ageBand] = (counts[lesson.ageBand] || 0) + 1;
+  check(!ids.has(lesson.id), `unique lesson id ${lesson.id}`);
+  ids.add(lesson.id);
+  check(Boolean(lesson.title && lesson.pillar && lesson.ageBand), `lesson ${lesson.id} has title, pillar, ageBand`);
+}
+check(counts["4-7"] === 40, `40 lessons for ages 4-7 (got ${counts["4-7"]})`);
+check(counts["8-11"] === 48, `48 lessons for ages 8-11 (got ${counts["8-11"]})`);
+check(counts["12-16"] === 48, `48 lessons for ages 12-16 (got ${counts["12-16"]})`);
+
+const requiredFiles = [
+  "index.html",
+  "app/parent.html",
+  "app/lesson.html",
+  "app/curriculum.html",
+  "css/styles.css",
+  "js/app.js",
+  "js/parent.js",
+  "js/lesson-player.js",
+  "js/curriculum.js",
+  "data/curriculum.js",
+  "data/lessons.json",
+  "docs/concept-positioning.md",
+  "docs/curriculum-4-16.md",
+  "docs/structure-architecture.md",
+  "lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md"
+];
+for (const file of requiredFiles) {
+  check(fs.existsSync(path.join(root, file)), `exists: ${file}`);
+}
+
+if (failures > 0) {
+  console.error(`\n${failures} check(s) failed.`);
+  process.exit(1);
+}
+console.log("\nAll checks passed.");

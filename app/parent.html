@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parent dashboard — PeepalKatha</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">🌳</span><span>PeepalKatha</span></a>
+    <nav aria-label="App navigation">
+      <a href="curriculum.html">Curriculum</a>
+      <a href="parent.html" aria-current="page">Parent dashboard</a>
+      <a href="lesson.html">Sample lesson</a>
+    </nav>
+  </header>
+  <main class="section">
+    <p class="eyebrow">Parent dashboard · Prototype with demo data</p>
+    <h2>You are always in the loop</h2>
+
+    <article class="age-panel">
+      <h3>Child profile</h3>
+      <p class="goal">Age band 8–11 · Language: Hindi · Two lessons a week · Sensitive topics: parent-approved</p>
+      <div class="hero-actions" style="justify-content:flex-start">
+        <a class="button" href="lesson.html">Start sample lesson</a>
+        <a class="button button-secondary" href="curriculum.html">Browse curriculum</a>
+      </div>
+    </article>
+
+    <article class="age-panel" style="margin-top:1rem">
+      <h3>Latest lesson summary</h3>
+      <p><strong>The Secret That Must Be Told</strong> — <span id="lesson-status">not completed yet</span></p>
+      <p>Your child learnt the three warning signs of unsafe attention: special gifts, alone time and secrecy. They practised refusing and telling, including when the person is known to the family.</p>
+      <p class="parent-prompt">Ask at dinner: “Who are your three safe people? What would you do if someone said, ‘Don't tell your parents’?”</p>
+      <p><strong>This week's task:</strong> your child names their three safe people to you and asks whether you will listen first without getting angry. Please answer calmly and clearly: yes.</p>
+    </article>
+
+    <article class="age-panel" style="margin-top:1rem">
+      <h3>Progress by pillar</h3>
+      <ul class="lesson-list" id="progress-list"></ul>
+    </article>
+
+    <article class="age-panel" style="margin-top:1rem">
+      <h3>Your controls</h3>
+      <ul>
+        <li>Pause, skip or repeat any topic</li>
+        <li>Choose languages and sensitive-topic settings</li>
+        <li>Session limits and lesson schedule</li>
+        <li>Export or delete your child's data at any time</li>
+      </ul>
+      <p>If your child ever discloses something worrying: stay calm, believe them, reassure them it is not their fault, and seek help promptly. Child Helpline (India): <strong>1098</strong>.</p>
+    </article>
+  </main>
+  <footer><p><strong>PeepalKatha</strong> — Life lessons for children, with parents in the loop.</p></footer>
+  <script src="../js/parent.js"></script>
+</body>
+</html>

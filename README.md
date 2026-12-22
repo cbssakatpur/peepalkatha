@@ -22,6 +22,14 @@ Early concept prototype. This repository contains:
 - `lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md` — a full
   sample voice-lesson script with branches, parent summary and safeguarding
   notes, showing the tone and structure of a PeepalKatha lesson.
+- `docs/structure-architecture.md` — what the concept entails: product
+  surfaces, content system, safeguarding, data, technology phases and
+  repository layout.
+- `app/` — prototypes: parent dashboard, interactive sample lesson player,
+  and full curriculum browser.
+- `data/lessons.json` — canonical catalogue of all 136 lessons.
+- `tests/validate-data.js` — data and structure checks, run in CI.
+- `.github/workflows/pages.yml` — GitHub Pages deployment on push to `main`.
 
 ## Principles
 
