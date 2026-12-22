@@ -47,6 +47,24 @@
 - Scripts are written natively in each language with local idiom, greetings and forms of address for parents and elders. Hinglish is a first-class language version: the Hindi-English mix children actually speak, written deliberately, not broken Hindi.
 - Language set: Hinglish, Hindi, Bhojpuri, Punjabi, Garhwali, Kumaoni, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Arabic, English.
 
+## Younger companions — identification by age
+
+*Direction by Chandrabhan, 22 December 2026: a few younger companions as well, so that teenagers (and every age group) identify.*
+
+Katha remains the narrator and the moral anchor in every lesson. Around Katha sits a small family of younger fictional companions who live the dilemmas on screen, so each age group sees "someone like me":
+
+- **Chinnu** — a cheerful myna bird, ages 4–7. Songs, rhymes, repetition, movement. Removed for older bands.
+- **Tara (10)** — curious, notebook in hand, asks the questions children are afraid to ask. Ages 8–11.
+- **Veer (10)** — friendly, cricket ball in hand, impulsive first, thoughtful after Katha's pause. Ages 8–11.
+- **Anaya (15)** — confident teenager, backpack, phone in pocket; faces peer pressure, photo pressure, study and dincharya dilemmas. Ages 12–16.
+- **Aarav (16)** — thoughtful teenager, football; faces money, gaming, anger, friendship and future-choice dilemmas. Ages 12–16.
+
+### Boundaries for younger companions
+- They are **story characters, not AI confidants**. The child never chats privately with Tara, Veer, Anaya or Aarav; Katha narrates, pauses and teaches.
+- No romantic pairing, no "cool elder brother/sister who keeps secrets", no peer who advises against parents. When a young companion is tempted to hide something, the story shows them telling parents — and being glad they did.
+- Teen companions are a little older than the viewer (15–16 for the 12–16 band) so teenagers look up slightly, never down.
+- Names, clothes, homes and speech localise per language version; the five roles stay constant for recognition.
+- Diverse skin tones, hair, bodies and everyday clothes; no glamour, no metro stock look.
+
 ## Variations to test
 
-- A small companion bird (Chinnu) for ages 4–7 only, to carry songs and repetition; removed for older bands so teenagers are never patronised.
