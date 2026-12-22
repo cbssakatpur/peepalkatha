@@ -44,11 +44,13 @@ The rule is identical across all three. Games and songs never soften, gamify awa
 - Lyrics written natively per language by songwriters from that community; safeguarding review of every line.
 - Songs travel home: parents hear the rule at the dinner table. Parent summary includes the hook line.
 
-### Sample hooks (Hinglish drafts, for native rewriting)
-- Body safety (4–7): "Mera shareer, mera haq hai / No matlab no, bas yahi sach hai" — My body, my right; no means no.
-- Secrets (8–11): "Surprise hai khushi, secret hai bojh / Gift, akele, chup — teeno ko rok" — Surprises are happy, secrets are a burden; gifts, alone time, silence — stop all three.
-- Online (12–16): "Photo bheja, control gaya / Pause karo, socho, phir bolo na" — Once sent, control is gone; pause, think, say no.
-- Money (8–11): "Pehle zaroorat, phir hai shauk / Gullak mein daalo, sapna hoga pakka" — Needs first, then wants; feed the saving jar.
+### Sample hooks (refined Hindi drafts, for native rewriting in each language)
+
+Vocabulary rule: refined Hindi and native regional words preferred over Persian/Urdu/Arabic loanwords where a clear native equivalent exists (adhikaar not haq, aavashyakta not zaroorat, ichchha not shauk).
+- Body safety (4–7): "Mera shareer, mera adhikaar hai / Na hai na, bas yahi satya hai" — My body, my right; no means no.
+- Secrets (8–11): "Khushi chhupana uphaar hai, dukh chhupana bojh / Uphaar, akela, chuppi — teen sanket, turant batao" — Surprises are happy, secrets are a burden; gifts, alone time, silence — stop all three.
+- Online (12–16): "Chhavi bheji, niyantran gaya / Ruko, socho, phir na kaho" — Once sent, control is gone; pause, think, say no.
+- Money (8–11): "Pehle aavashyakta, phir man ki ichchha / Bachat-peti mein daalo, sapna hoga saccha" — Needs first, then wants; feed the saving jar.
 
 ## Lesson data
 

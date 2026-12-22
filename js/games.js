@@ -50,8 +50,8 @@
     chantBtn.addEventListener("click", function () {
       window.speechSynthesis.cancel();
       var lines = [
-        "Surprise hai khushi, secret hai bojh.",
-        "Gift, akele, chup — teeno ko rok!",
+        "Khushi chhupana uphaar hai, dukh chhupana bojh.",
+        "Uphaar, akela, chuppi — teen sanket, turant batao!",
         "Katha kehti hai, sun lo baat.",
         "Maa Papa ko batao, yahi hai saath."
       ];
