@@ -27,6 +27,13 @@
 - Saving and investing basics: byaaj (interest), compounding, risk, scams promising double money.
 - Earning honestly: skills, caution with freelancing and fake job traps; family dhan: respect and contribution.
 
+### Financial education at a little higher age (10–16 bridge)
+*Direction by Chandrabhan, 22 December 2026: proper financial education begins a little higher, once counting and saving are habits.*
+- **10–12:** bank khaata (account) and passbook, byaaj (interest) in simple counting, mehngai (inflation) through atta and doodh prices over years, bima (insurance) as samuhik suraksha (shared protection).
+- **12–14:** budget, karz (debt) and its cost, credit card trap, UPI and digital suraksha, vigyapan and dark patterns, counting true yearly cost of subscriptions.
+- **14–16:** nivesh (investment) basics — share, mutual fund, SIP as concepts with risk first; compounding counted over years; kar (tax) as nagrik yogdaan (citizen contribution); fraud and double-money scams; earning, skill and honest work.
+- Always: risk before return, parents in the loop, no real-money trading or gambling-like products for children, no financial advice to individual families.
+
 ## Teaching rules
 - Real counting with real objects before screens; parents count with the child.
 - No child is shamed for family income; lessons work with ₹10 pocket money or none.
