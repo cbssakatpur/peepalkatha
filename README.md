@@ -24,6 +24,8 @@ Early concept prototype. This repository contains:
   branches, parent summaries and safeguarding notes, one per age band:
   ages 4–7 “My Body Belongs to Me”, ages 8–11 “The Secret That Must Be Told”,
   ages 12–16 “Just One Photo”.
+- `docs/katha-character-bible.md` — Katha's character, look, voice and
+  behaviour rules.
 - `docs/ai-companion-spec.md` — the AI storyteller companion who delivers
   and narrates every lesson: character, boundaries, safeguarding flow.
 - `docs/video-voice-spec.md` — all lessons video-based, neutral voice in
