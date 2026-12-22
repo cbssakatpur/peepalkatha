@@ -75,6 +75,45 @@
     renderMoney("");
   }
 
+  // Daily planning game, ages 12-16
+  var dayPanel = document.getElementById("day-panel");
+  if (dayPanel) {
+    var blocks = [
+      { key: "nidra", label: "🌙 Nidra (sleep)", hours: 8 },
+      { key: "school", label: "🏫 School + yatra", hours: 7 },
+      { key: "adhyayan", label: "📚 Adhyayan (study)", hours: 2 },
+      { key: "khel", label: "🏃 Khel / vyayam", hours: 1 },
+      { key: "parivaar", label: "🏠 Parivaar", hours: 1 },
+      { key: "screen", label: "📱 Screen", hours: 1 },
+      { key: "vishraam", label: "🌿 Vishraam / bhojan / anya", hours: 4 }
+    ];
+    function total() { return blocks.reduce(function (s, b) { return s + b.hours; }, 0); }
+    function renderDay() {
+      var tot = total();
+      var advice = "";
+      var get = function (k) { return blocks.filter(function (b) { return b.key === k; })[0].hours; };
+      if (tot !== 24) advice = "Katha says: a day has exactly 24 hours. You have planned " + tot + ". Count again.";
+      else if (get("nidra") < 8) advice = "Katha says: nidra below 8 hours weakens adhyayan. Protect sleep first.";
+      else if (get("screen") > 2) advice = "Katha says: screen samay is like dhan — count it. Above 2 hours, it starts eating khel and parivaar.";
+      else if (get("khel") < 1) advice = "Katha says: sharir is the base of learning. Keep at least 1 hour of khel or vyayam.";
+      else if (get("parivaar") < 1) advice = "Katha says: parivaar samay is protected. One hour, without phone.";
+      else advice = "✅ Santulit din! Balanced day. Samay gaya to gaya, laut ke na aaye — yojana bana lo, din safal ho jaaye. Show this plan to your parents tonight.";
+      dayPanel.innerHTML = blocks.map(function (b) {
+        return "<p><strong>" + b.label + ": " + b.hours + "h</strong> " +
+          '<button class="button button-secondary" data-day="' + b.key + '" data-delta="-1" type="button">−</button> ' +
+          '<button class="button" data-day="' + b.key + '" data-delta="1" type="button">+</button></p>';
+      }).join("") + "<p><strong>Total: " + tot + " / 24 hours</strong></p><p>" + advice + "</p>";
+      dayPanel.querySelectorAll("button[data-day]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var b = blocks.filter(function (x) { return x.key === btn.getAttribute("data-day"); })[0];
+          b.hours = Math.max(0, Math.min(14, b.hours + parseInt(btn.getAttribute("data-delta"), 10)));
+          renderDay();
+        });
+      });
+    }
+    renderDay();
+  }
+
   var chantBtn = document.getElementById("chant-btn");
   if (chantBtn && "speechSynthesis" in window) {
     chantBtn.addEventListener("click", function () {

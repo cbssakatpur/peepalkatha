@@ -24,6 +24,8 @@ Early concept prototype. This repository contains:
   branches, parent summaries and safeguarding notes, one per age band:
   ages 4–7 “My Body Belongs to Me”, ages 8–11 “The Secret That Must Be Told”,
   ages 12–16 “Just One Photo”.
+- `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
+  planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
   by age, with a playable bachat-peti game.
 - `docs/games-and-songs-spec.md` — games, songs and rhymes carrying every

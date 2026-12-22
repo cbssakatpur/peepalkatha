@@ -56,6 +56,7 @@ const requiredFiles = [
   "docs/cultural-localisation.md",
   "docs/games-and-songs-spec.md",
   "docs/money-counting-saving.md",
+  "docs/daily-planning-discipline.md",
   "app/games.html",
   "js/games.js",
   "lessons/sample-lesson-ages-4-7-my-body-belongs-to-me.md",
