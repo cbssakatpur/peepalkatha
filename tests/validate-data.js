@@ -55,6 +55,7 @@ const requiredFiles = [
   "docs/katha-character-bible.md",
   "docs/cultural-localisation.md",
   "docs/games-and-songs-spec.md",
+  "docs/money-counting-saving.md",
   "app/games.html",
   "js/games.js",
   "lessons/sample-lesson-ages-4-7-my-body-belongs-to-me.md",

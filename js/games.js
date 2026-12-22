@@ -45,6 +45,36 @@
   }
   render();
 
+  // Money counting and saving game
+  var moneyPanel = document.getElementById("money-panel");
+  if (moneyPanel) {
+    var saved = 0, goal = 50;
+    function renderMoney(msg) {
+      var left = goal - saved;
+      moneyPanel.innerHTML = "<p><strong>Bachat-peti: ₹" + saved + " of ₹" + goal + "</strong>" +
+        (left > 0 ? " — ₹" + left + " more to count and save.</p>" : " — goal reached! 🎉</p>") +
+        "<p>" + "🪙".repeat(Math.min(saved, 20)) + "</p>" +
+        (msg ? "<p>" + msg + "</p>" : "") +
+        (left > 0
+          ? '<p><button class="button" data-coin="1" type="button">+ ₹1 coin</button> ' +
+            '<button class="button" data-coin="2" type="button">+ ₹2 coin</button> ' +
+            '<button class="button" data-coin="5" type="button">+ ₹5 coin</button> ' +
+            '<button class="button button-secondary" data-coin="10" type="button">+ ₹10 note</button></p>'
+          : '<p>Katha says: you counted, waited and saved. Now tell your parents your next goal.</p><p><button class="button" id="money-again" type="button">Save again</button></p>');
+      moneyPanel.querySelectorAll("button[data-coin]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var coin = parseInt(btn.getAttribute("data-coin"), 10);
+          var before = saved;
+          saved = Math.min(goal, saved + coin);
+          renderMoney("You counted: ₹" + before + " + ₹" + coin + " = ₹" + saved + ".");
+        });
+      });
+      var again = document.getElementById("money-again");
+      if (again) again.addEventListener("click", function () { saved = 0; renderMoney(""); });
+    }
+    renderMoney("");
+  }
+
   var chantBtn = document.getElementById("chant-btn");
   if (chantBtn && "speechSynthesis" in window) {
     chantBtn.addEventListener("click", function () {
