@@ -29,8 +29,8 @@ Purpose: the control room. Parents are the account holders.
 - Controls: pause, skip, repeat, session limits, delete child data
 - Billing: subscription, free first lessons, family plan
 
-### 2.3 Child lesson player (phase 1)
-Purpose: a safe, bounded, video-based lesson experience with a neutral narrator voice in the child's regional language (see `docs/video-voice-spec.md`).
+### 2.3 AI companion and child lesson player (phase 1)
+Purpose: a safe, bounded, video-based lesson experience delivered and narrated by Katha, the AI storyteller companion, in a neutral voice in the child's regional language (see `docs/ai-companion-spec.md` and `docs/video-voice-spec.md`). The companion is a fictional narrator, never a friend or confidant: no secrets, no open-ended chat, every session ends by sending the child back to their parents.
 - No free chat. Scripted, expert-reviewed lesson flows with branching choices.
 - Story → "What would you do?" → one clear rule → practise → weekly task
 - Large touch targets, audio-first, minimal text for younger bands

@@ -74,5 +74,23 @@
     });
   }
 
+  var langMap = { hi: "hi-IN", bho: "hi-IN", pa: "pa-IN", ta: "ta-IN", ml: "ml-IN", bn: "bn-IN", te: "te-IN", ar: "ar-SA", en: "en-IN" };
+  var narrateBtn = document.getElementById("narrate-btn");
+  var langSelect = document.getElementById("lesson-language");
+  if (narrateBtn && "speechSynthesis" in window) {
+    narrateBtn.addEventListener("click", function () {
+      var textEl = panel.querySelector(".lesson-text");
+      if (!textEl) return;
+      window.speechSynthesis.cancel();
+      var utterance = new SpeechSynthesisUtterance(textEl.textContent);
+      utterance.lang = langMap[langSelect ? langSelect.value : "en"] || "en-IN";
+      utterance.rate = 0.95;
+      window.speechSynthesis.speak(utterance);
+    });
+  } else if (narrateBtn) {
+    narrateBtn.disabled = true;
+    narrateBtn.textContent = "Narration not supported in this browser";
+  }
+
   render("start");
 })();
