@@ -18,8 +18,23 @@
   <main class="section">
     <p class="eyebrow">Ages 8–11 · Safe people</p>
     <h2>The Secret That Must Be Told</h2>
-    <p class="goal">Interactive prototype of the sample lesson. In the real product this is voice-first, with a parent summary afterwards.</p>
-    <article class="age-panel" id="lesson-panel" aria-live="polite"></article>
+    <p class="goal">Interactive prototype of the sample lesson. In the real product this is an animated video with a neutral narrator voice in your child's regional language, pausing at each choice, with a parent summary afterwards.</p>
+    <div class="age-panel" style="text-align:center">
+      <video id="lesson-video" controls preload="none" style="width:100%;max-width:720px;border-radius:12px;background:#21312a" aria-label="Lesson video placeholder">
+        Your browser does not support video. In production, the animated lesson video plays here.
+      </video>
+      <p class="goal">Animated video · neutral narrator voice · subtitles · pauses at each choice</p>
+      <label>Lesson language
+        <select id="lesson-language">
+          <option value="hi">Hindi</option><option value="bho">Bhojpuri</option>
+          <option value="pa">Punjabi</option><option value="ta">Tamil</option>
+          <option value="ml">Malayalam</option><option value="bn">Bengali</option>
+          <option value="te">Telugu</option><option value="ar">Arabic</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </div>
+    <article class="age-panel" id="lesson-panel" aria-live="polite" style="margin-top:1rem"></article>
     <p><a href="parent.html">See the parent summary for this lesson →</a></p>
   </main>
   <footer><p><strong>PeepalKatha</strong> — Life lessons for children, with parents in the loop.</p></footer>

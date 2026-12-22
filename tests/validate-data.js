@@ -25,6 +25,9 @@ for (const lesson of data.lessons) {
   check(!ids.has(lesson.id), `unique lesson id ${lesson.id}`);
   ids.add(lesson.id);
   check(Boolean(lesson.title && lesson.pillar && lesson.ageBand), `lesson ${lesson.id} has title, pillar, ageBand`);
+  check(lesson.media && lesson.media.basis === "video", `lesson ${lesson.id} is video-based`);
+  check(lesson.media && lesson.media.voice === "neutral", `lesson ${lesson.id} has neutral voice`);
+  check(lesson.media && lesson.media.languages.length === 9, `lesson ${lesson.id} has 9 regional languages`);
 }
 check(counts["4-7"] === 40, `40 lessons for ages 4-7 (got ${counts["4-7"]})`);
 check(counts["8-11"] === 48, `48 lessons for ages 8-11 (got ${counts["8-11"]})`);
@@ -45,6 +48,7 @@ const requiredFiles = [
   "docs/concept-positioning.md",
   "docs/curriculum-4-16.md",
   "docs/structure-architecture.md",
+  "docs/video-voice-spec.md",
   "lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md"
 ];
 for (const file of requiredFiles) {

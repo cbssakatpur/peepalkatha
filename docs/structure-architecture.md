@@ -4,7 +4,7 @@
 
 ## 1. Positioning in one paragraph
 
-PeepalKatha is parent-guided life-skills mentoring for children aged 4–16, delivered through voice-first stories and scenarios in the child's language. The customer is the parent; the learner is the child. It is a structured curriculum, not open-ended chat, not a companion, not a marketplace. No stranger contact, no private messaging, no meetings, no secrets from parents.
+PeepalKatha is parent-guided life-skills mentoring for children aged 4–16, delivered through video-based stories and scenarios with a neutral voice in Indian regional languages in the child's language. The customer is the parent; the learner is the child. It is a structured curriculum, not open-ended chat, not a companion, not a marketplace. No stranger contact, no private messaging, no meetings, no secrets from parents.
 
 Every structural decision below follows from that paragraph. If a feature weakens parent control, safeguarding or curriculum clarity, it does not ship.
 
@@ -30,7 +30,7 @@ Purpose: the control room. Parents are the account holders.
 - Billing: subscription, free first lessons, family plan
 
 ### 2.3 Child lesson player (phase 1)
-Purpose: a safe, bounded, voice-first lesson experience.
+Purpose: a safe, bounded, video-based lesson experience with a neutral narrator voice in the child's regional language (see `docs/video-voice-spec.md`).
 - No free chat. Scripted, expert-reviewed lesson flows with branching choices.
 - Story → "What would you do?" → one clear rule → practise → weekly task
 - Large touch targets, audio-first, minimal text for younger bands
@@ -90,7 +90,7 @@ Lesson object (canonical shape, see `data/lessons.json`):
 - Parent web app + child lesson player (PWA first; native later if needed)
 - Backend API: accounts, consent, child profiles, lesson delivery, progress, summaries
 - Database with strict access control; object storage for audio
-- Voice: recorded storyteller audio + speech recognition for child choices, with tap fallback
+- Video: animated lesson masters with interactive pause points, subtitles, neutral-voice narration per regional language, speech recognition for child choices with tap fallback, offline packs
 - Safeguarding review queue and parent notification
 - Payments: UPI/cards via Indian payment provider; free first lessons
 

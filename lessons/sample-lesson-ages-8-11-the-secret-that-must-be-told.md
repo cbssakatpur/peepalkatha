@@ -5,7 +5,7 @@
 **Age group:** 8–11
 **Pillar:** Safe people, strangers and unsafe situations
 **Duration:** 10 minutes
-**Format:** Voice story with choices. Parent summary at the end.
+**Format:** Animated video story with interactive pause-point choices, neutral narrator voice in the child's regional language, subtitles on. Parent summary at the end.
 **Learning goal:** The child can recognise three warning signs — special gifts, alone time and secrecy — and knows exactly what to say and whom to tell.
 
 > Production note: This is a draft script for expert review. Names, foods, games and family details should be localised for each language version. The storyteller is a warm, grandparent-like fictional narrator, clearly introduced as a storyteller, never as a family member or friend.

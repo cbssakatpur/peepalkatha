@@ -1,13 +1,13 @@
 # Full curriculum: Life lessons for ages 4–16
 
-*Draft prepared 22 December 2026 for Chandrabhan's children's life-skills concept. Parent-guided, voice-first, story-led, in the child's language. Separate brand and safeguarding model from KushuKissu (adults only). All body-safety, adolescence and mental-health content to be reviewed by qualified child-development, education and child-safety experts before production.*
+*Draft prepared 22 December 2026 for Chandrabhan's children's life-skills concept. Parent-guided, video-based lessons with a neutral voice in Indian regional languages, same language approach as KushuKissu.com. Separate brand and safeguarding model from KushuKissu (adults only). All body-safety, adolescence and mental-health content to be reviewed by qualified child-development, education and child-safety experts before production.*
 
 ---
 
 ## How the curriculum is organised
 
 **Three age bands**
-- **Ages 4–7:** "My body, my feelings, my safe people" — 5–8 minute stories, songs and voice games, parent nearby.
+- **Ages 4–7:** "My body, my feelings, my safe people" — 5–8 minute animated video stories and songs, neutral-voice narration, parent nearby.
 - **Ages 8–11:** "Smart choices in the real world" — 8–12 minute scenarios and role-play, parent dashboard and prompts.
 - **Ages 12–16:** "Growing up without getting misled" — 10–15 minute dilemmas and reflection, respectful mentor tone.
 
@@ -23,7 +23,7 @@
 
 **Every lesson follows the same rhythm**
 1. Story or scenario (2–4 minutes)
-2. "What would you do?" — child answers by voice
+2. "What would you do?" — video pauses, child answers by voice or tap
 3. One clear rule or skill, in simple words
 4. Small real-life task for the week
 5. Parent summary with one dinner-table question

@@ -5,7 +5,8 @@
 School teaches subjects. PeepalKatha teaches life: body safety, safe people
 and strangers, talking to parents, feelings and confidence, money, time and
 screens, friendship and online life, and practical everyday skills — through
-stories and scenarios in the child's language.
+animated video stories with a neutral voice in the child's regional language
+(Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English).
 
 What grandparents once taught, taught safely for today's children.
 
@@ -22,6 +23,8 @@ Early concept prototype. This repository contains:
 - `lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md` — a full
   sample voice-lesson script with branches, parent summary and safeguarding
   notes, showing the tone and structure of a PeepalKatha lesson.
+- `docs/video-voice-spec.md` — all lessons video-based, neutral voice in
+  Indian regional languages, same language approach as KushuKissu.com.
 - `docs/structure-architecture.md` — what the concept entails: product
   surfaces, content system, safeguarding, data, technology phases and
   repository layout.

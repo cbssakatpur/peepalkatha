@@ -43,12 +43,12 @@ Primary audience at launch:
 - Parents who want life-skills and safety education in their mother tongue
 - Parents who feel unsure how to start difficult conversations
 
-The child experiences a warm, story-led voice companion. The parent chooses topics, sees progress, receives conversation prompts, and stays in control.
+The child experiences warm, animated video stories with a neutral narrator voice in their regional language. The parent chooses topics, sees progress, receives conversation prompts, and stays in control.
 
 ## 4. Positioning
 
 ### Category
-Parent-guided life-skills mentoring for children, delivered through voice, stories and scenarios in Indian languages.
+Parent-guided life-skills mentoring for children, delivered through animated video stories and scenarios with a neutral voice in Indian regional languages (Hindi, Bhojpuri, Punjabi, Tamil, Malayalam, Bengali, Telugu, Arabic, English — the same language approach as KushuKissu).
 
 ### What it is
 - A structured curriculum, not open-ended chat
@@ -74,7 +74,7 @@ Parent-guided life-skills mentoring for children, delivered through voice, stori
 ## 5. The three age groups
 
 ### Ages 4–7 — "My body, my feelings, my safe people"
-Format: 5–8 minute stories, songs, voice games. Parent nearby.
+Format: 5–8 minute animated video stories and songs with neutral-voice narration. Parent nearby.
 Tone: warm grandparent-storyteller, simple words, repetition.
 
 Topics:
@@ -118,7 +118,7 @@ Topics:
 ## 6. How a session works
 
 1. **Parent chooses** the age group, language and topic track.
-2. **Child listens and responds** to a story or scenario by voice.
+2. **Child watches and responds** to a video story or scenario, by voice or tap, at interactive pause points.
 3. **The companion asks, not lectures:** "What could she do next?" "Who could he tell?"
 4. **Small real-life task:** save ₹10 this week, plan tomorrow's evening, tell a parent one thing from today.
 5. **Parent summary:** what was taught, how the child responded in broad terms, and one question to ask at dinner.
