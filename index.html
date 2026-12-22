@@ -23,7 +23,7 @@
       <a href="app/lesson.html">Sample lesson</a>
       <a href="app/parent.html">Parent dashboard</a>
     </nav>
-    <a class="button button-small" href="#waitlist">Join the waitlist</a>
+    <a class="button button-small" href="#signup">Sign up free</a>
   </header>
 
   <main id="top">
@@ -33,10 +33,10 @@
       <p class="hero-copy">
         Good touch and bad touch. Strangers and secrets. Money, time, confidence
         and telling you the truth. PeepalKatha teaches the lessons nobody teaches —
-        through animated video stories with a neutral voice in your child's language, with you always in the loop.
+        through Katha, our AI storyteller companion — animated video, games, songs and rhymes in your child's own language and culture, with you always in the loop.
       </p>
       <div class="hero-actions">
-        <a class="button" href="#waitlist">Start the free first lessons</a>
+        <a class="button" href="#signup">Sign up for free first lessons</a>
         <a class="button button-secondary" href="#ages">See the age-wise curriculum</a>
       </div>
       <ul class="trust-strip" aria-label="Trust commitments">
@@ -83,36 +83,62 @@
       </div>
     </section>
 
-    <section class="section waitlist" id="waitlist">
-      <p class="eyebrow">Launching soon</p>
-      <h2>Be first to try the free lessons</h2>
-      <p>Tell us your child's age group and language. We will write when the first lessons open.</p>
-      <form id="waitlist-form">
-        <label>
-          Parent email
-          <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
-        </label>
-        <label>
-          Child's age group
-          <select name="ageGroup" required>
-            <option value="">Choose</option>
-            <option>4–7</option>
-            <option>8–11</option>
-            <option>12–16</option>
-          </select>
-        </label>
-        <label>
-          Language
-          <select name="language" required>
-            <option value="">Choose</option>
-            <option>Hinglish</option><option>Hindi</option><option>Bhojpuri</option><option>Punjabi</option><option>Garhwali</option><option>Kumaoni</option><option>Marathi</option><option>Kannada</option>
-            <option>Tamil</option><option>Malayalam</option><option>Bengali</option>
-            <option>Telugu</option><option>English</option>
-          </select>
-        </label>
-        <button class="button" type="submit">Join the waitlist</button>
-        <p class="form-note" id="form-note">Demo form: connect this to your waitlist provider before launch. No data leaves this page.</p>
-      </form>
+    <section class="section signup" id="signup">
+      <div class="signup-grid">
+        <div class="signup-copy">
+          <p class="eyebrow">Sign up — launching soon</p>
+          <h2>Free first lessons for your child</h2>
+          <p>Sign up as a parent and we will write when the first lessons open in your child's language.</p>
+          <ul class="signup-benefits">
+            <li>Free first-lessons pack for your child's age group</li>
+            <li>Katha's video stories, games, songs and rhymes</li>
+            <li>Hinglish, Hindi, Tamil, Telugu, Marathi, Malayalam, Bengali, Kannada, Garhwali, Kumaoni and more</li>
+            <li>Parent summary after every lesson</li>
+            <li>No stranger contact. No secrets from parents. Ever.</li>
+          </ul>
+        </div>
+        <form id="waitlist-form" novalidate>
+          <h3>Parent sign-up</h3>
+          <label>
+            Parent name
+            <input type="text" name="parentName" required autocomplete="name" placeholder="Your name">
+          </label>
+          <label>
+            Parent email
+            <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Mobile (optional, for launch message)
+            <input type="tel" name="mobile" autocomplete="tel" inputmode="tel" placeholder="+91">
+          </label>
+          <div class="form-row">
+            <label>
+              Child's age group
+              <select name="ageGroup" required>
+                <option value="">Choose</option>
+                <option>4–7</option>
+                <option>8–11</option>
+                <option>12–16</option>
+              </select>
+            </label>
+            <label>
+              Language
+              <select name="language" required>
+                <option value="">Choose</option>
+                <option>Hinglish</option><option>Hindi</option><option>Bhojpuri</option><option>Punjabi</option><option>Garhwali</option><option>Kumaoni</option><option>Marathi</option><option>Kannada</option>
+                <option>Tamil</option><option>Malayalam</option><option>Bengali</option>
+                <option>Telugu</option><option>Arabic</option><option>English</option>
+              </select>
+            </label>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>I am the parent or guardian and agree to receive launch updates about PeepalKatha.</span>
+          </label>
+          <button class="button button-large" type="submit">Sign up free</button>
+          <p class="form-note" id="form-note">Demo form: connect this to your sign-up provider before launch. No data leaves this page.</p>
+        </form>
+      </div>
     </section>
   </main>
 

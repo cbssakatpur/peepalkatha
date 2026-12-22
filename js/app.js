@@ -59,9 +59,10 @@
   var note = document.getElementById("form-note");
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
     var values = new FormData(form);
     note.textContent =
-      "Thank you. You are on the list for ages " + values.get("ageGroup") +
+      "Thank you, " + values.get("parentName") + ". You are signed up for ages " + values.get("ageGroup") +
       " in " + values.get("language") +
       ". (Demo only — connect a waitlist provider before launch.)";
     note.classList.add("success");
