@@ -24,7 +24,9 @@ Early concept prototype. This repository contains:
   branches, parent summaries and safeguarding notes, one per age band:
   ages 4–7 “My Body Belongs to Me”, ages 8–11 “The Secret That Must Be Told”,
   ages 12–16 “Just One Photo”, plus Anaya's first teen scene
-  “Sab Has Rahe The” (`lessons/anaya-first-scene-sab-has-rahe-the.md`).
+  “Sab Has Rahe The” (`lessons/anaya-first-scene-sab-has-rahe-the.md`)
+  and Aarav's first teen scene “Bachat-Peti Aur Ek Aur Khel”
+  (`lessons/aarav-first-scene-bachat-peti.md`).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
