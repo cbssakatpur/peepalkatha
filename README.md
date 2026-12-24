@@ -26,7 +26,9 @@ Early concept prototype. This repository contains:
   ages 12–16 “Just One Photo”, plus Anaya's first teen scene
   “Sab Has Rahe The” (`lessons/anaya-first-scene-sab-has-rahe-the.md`)
   and Aarav's first teen scene “Bachat-Peti Aur Ek Aur Khel”
-  (`lessons/aarav-first-scene-bachat-peti.md`).
+  (`lessons/aarav-first-scene-bachat-peti.md`), and Tara and Veer's
+  first scene “Ajnabi Ne Kaha, Chalo”
+  (`lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md`).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money

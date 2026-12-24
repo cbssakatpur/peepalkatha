@@ -63,7 +63,8 @@ const requiredFiles = [
   "lessons/sample-lesson-ages-8-11-the-secret-that-must-be-told.md",
   "lessons/sample-lesson-ages-12-16-just-one-photo.md",
   "lessons/anaya-first-scene-sab-has-rahe-the.md",
-  "lessons/aarav-first-scene-bachat-peti.md"
+  "lessons/aarav-first-scene-bachat-peti.md",
+  "lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md"
 ];
 for (const file of requiredFiles) {
   check(fs.existsSync(path.join(root, file)), `exists: ${file}`);
