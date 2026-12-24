@@ -28,7 +28,9 @@ Early concept prototype. This repository contains:
   and Aarav's first teen scene “Bachat-Peti Aur Ek Aur Khel”
   (`lessons/aarav-first-scene-bachat-peti.md`), and Tara and Veer's
   first scene “Ajnabi Ne Kaha, Chalo”
-  (`lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md`).
+  (`lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md`), and
+  Chinnu's first scene “Achanak Khushi ya Chhupi Baat?”
+  (`lessons/chinnu-first-scene-achanak-khushi-ya-chhupi-baat.md`).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
