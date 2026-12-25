@@ -30,7 +30,10 @@ Early concept prototype. This repository contains:
   first scene “Ajnabi Ne Kaha, Chalo”
   (`lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md`), and
   Chinnu's first scene “Achanak Khushi ya Chhupi Baat?”
-  (`lessons/chinnu-first-scene-achanak-khushi-ya-chhupi-baat.md`).
+  (`lessons/chinnu-first-scene-achanak-khushi-ya-chhupi-baat.md`), plus
+  the first re-rooted language version, Chinnu in Tamil
+  (`lessons/ta/chinnu-tamil-first-scene-inba-aachariyam.md`, first draft
+  pending native Tamil writer and safeguarding review).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
