@@ -33,7 +33,9 @@ Early concept prototype. This repository contains:
   (`lessons/chinnu-first-scene-achanak-khushi-ya-chhupi-baat.md`), plus
   the first re-rooted language version, Chinnu in Tamil
   (`lessons/ta/chinnu-tamil-first-scene-inba-aachariyam.md`, first draft
-  pending native Tamil writer and safeguarding review).
+  pending native Tamil writer and safeguarding review), and Tara and
+  Veer in Tamil (`lessons/ta/tara-veer-tamil-first-scene-theriyaadhavar-sonnaar-vaa.md`,
+  also first draft pending native review).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
