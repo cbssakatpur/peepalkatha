@@ -35,7 +35,9 @@ Early concept prototype. This repository contains:
   (`lessons/ta/chinnu-tamil-first-scene-inba-aachariyam.md`, first draft
   pending native Tamil writer and safeguarding review), and Tara and
   Veer in Tamil (`lessons/ta/tara-veer-tamil-first-scene-theriyaadhavar-sonnaar-vaa.md`,
-  also first draft pending native review).
+  also first draft pending native review), and Anaya in Tamil as Iniya
+  (`lessons/ta/anaya-tamil-first-scene-ellarum-sirichanga.md`, also first
+  draft pending native review) — Tamil now covers all three age bands.
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money

@@ -67,7 +67,8 @@ const requiredFiles = [
   "lessons/tara-veer-first-scene-ajnabi-ne-kaha-chalo.md",
   "lessons/chinnu-first-scene-achanak-khushi-ya-chhupi-baat.md",
   "lessons/ta/chinnu-tamil-first-scene-inba-aachariyam.md",
-  "lessons/ta/tara-veer-tamil-first-scene-theriyaadhavar-sonnaar-vaa.md"
+  "lessons/ta/tara-veer-tamil-first-scene-theriyaadhavar-sonnaar-vaa.md",
+  "lessons/ta/anaya-tamil-first-scene-ellarum-sirichanga.md"
 ];
 for (const file of requiredFiles) {
   check(fs.existsSync(path.join(root, file)), `exists: ${file}`);
