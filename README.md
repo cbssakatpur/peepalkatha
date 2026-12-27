@@ -38,6 +38,9 @@ Early concept prototype. This repository contains:
   also first draft pending native review), and Anaya in Tamil as Iniya
   (`lessons/ta/anaya-tamil-first-scene-ellarum-sirichanga.md`, also first
   draft pending native review) — Tamil now covers all three age bands.
+  First Marathi collection, eight scenes based on Sant Tukaram and the
+  Ramcharitmanas (`lessons/mr/marathi-tukaram-ramcharitmanas-stories.md`,
+  first draft pending native Marathi writer, cultural and safeguarding review).
 - `docs/daily-planning-discipline.md` — dincharya, anushasan and daily
   planning from age 12, with a playable din yojana game.
 - `docs/money-counting-saving.md` — counting, saving and managing money
